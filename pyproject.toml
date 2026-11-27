@@ -34,3 +34,4 @@ include = ["llmdojo*"]
 skip_paths = ["_modidx.py"]
 
 [tool.nbdev]
+to_meta = ["export"]
